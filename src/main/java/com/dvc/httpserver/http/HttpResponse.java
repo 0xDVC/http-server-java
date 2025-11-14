@@ -11,7 +11,7 @@ public class HttpResponse {
     private byte[] body;
 
     private HttpResponse() {
-        headers.put("Server", "SimpleHttpServer/1.0");
+        headers.put("Server", "HttpServer/1.0");
         headers.put("Connection", "close");
     }
 

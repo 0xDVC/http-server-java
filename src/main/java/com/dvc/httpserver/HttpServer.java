@@ -18,7 +18,7 @@ public class HttpServer {
     private static ServerListenerThread serverThread;
 
     public static void main(String[] args) {
-        LOGGER.info("=== Simple HTTP Server Starting ===");
+        LOGGER.info("=== HTTP Server Starting ===");
 
         try {
             // Load configuration from classpath resource

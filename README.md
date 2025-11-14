@@ -12,7 +12,7 @@ mvn clean package
 
 **Run:**
 ```bash
-java -jar target/SimpleHttpServer-1.0-SNAPSHOT.jar
+java -jar target/HttpServer-1.0-SNAPSHOT.jar
 ```
 
 **Or with Docker:**
